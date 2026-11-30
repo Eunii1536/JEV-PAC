@@ -1,0 +1,44 @@
+{
+  "configs": {
+    "v2.2_locked": {
+      "score": 48.34,
+      "accuracy": 100.0,
+      "earliness": 17.8,
+      "early_words": 2.35,
+      "wrong_commits": 7,
+      "wasted": 0.0
+    },
+    "v2.4_exp_thresh_0.20": {
+      "score": 47.1,
+      "accuracy": 100.0,
+      "earliness": 15.2,
+      "early_words": 2.03,
+      "wrong_commits": 6,
+      "wasted": 0.0
+    },
+    "v2.4_exp_thresh_0.25": {
+      "score": 47.1,
+      "accuracy": 100.0,
+      "earliness": 15.2,
+      "early_words": 2.03,
+      "wrong_commits": 6,
+      "wasted": 0.0
+    },
+    "v2.4_exp_thresh_0.30": {
+      "score": 47.1,
+      "accuracy": 100.0,
+      "earliness": 15.2,
+      "early_words": 2.03,
+      "wrong_commits": 6,
+      "wasted": 0.0
+    },
+    "v2.4_exp_thresh_0.35": {
+      "score": 48.2,
+      "accuracy": 100.0,
+      "earliness": 17.6,
+      "early_words": 2.32,
+      "wrong_commits": 7,
+      "wasted": 0.0
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "jev": {
+    "importable": true,
+    "version": "0.7.6",
+    "entry_points": [
+      "system_one",
+      "Choice",
+      "Score",
+      "Noul"
+    ],
+    "error": null,
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "runtime": "typesafe-sdk",
+    "connected": true,
+    "model": "jev-latest"
+  },
+  "deterministic_fallback": {
+    "scored_calls": 79,
+    "fallback_calls": 68,
+    "fallback_share": 0.8608,
+    "scorer": "deterministic"
+  },
+  "latency_ms": {
+    "p50": 0.368,
+    "p95": 246.845,
+    "mean": 36.391,
+    "max": 341.87
+  },
+  "option_set_accuracy": {
+    "next_word": {
+      "hits": 5,
+      "n": 17,
+      "accuracy": 0.2941,
+      "top3_accuracy": 0.3529,
+      "mrr": 0.3998,
+      "coverage": 0.2152
+    },
+    "next_attribute": {
+      "hits": 10,
+      "n": 26,
+      "accuracy": 0.3846
+    },
+    "next_value": {
+      "hits": 0,
+      "n": 9,
+      "accuracy": 0.0
+    },
+    "target_product_singleton": {
+      "hits": 25,
+      "n": 25,
+      "accuracy": 1.0
+    }
+  },
+  "calibration_target_product": {
+    "n": 25,
+    "ece_10bin": 0.0,
+    "brier": 0.0,
+    "n_final": 4,
+    "ece_10bin_final": 0.0,
+    "brier_final": 0.0,
+    "note": "Confidence is a softmax over catalogue evidence, not a claim that the candidate is the final target: singleton steps before a correction are still labelled wrong here.  Commit safety comes from hard singleton validation plus revision cooldown, not from this probability.  The *_final metrics use only the last singleton step of each request, where the parsed constraints are complete."
+  }
+}

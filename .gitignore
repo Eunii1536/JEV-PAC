@@ -1,0 +1,21 @@
+# Environment secrets & keys
+.env
+*.env
+.env.*
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Node / frontend build
+visualizer/node_modules/
+visualizer/dist/
+
+# IDE & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

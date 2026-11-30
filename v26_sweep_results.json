@@ -1,0 +1,59 @@
+{
+  "v22": {
+    "score": 48.335060001021105,
+    "accuracy": 1.0,
+    "early_share": 0.17780655557257388,
+    "wrong_commits": 7,
+    "wasted": 0.0,
+    "cv_mean": 48.3350600010211,
+    "cv_std": 2.424754599507195,
+    "miss_ids": [
+      "dev-0040",
+      "dev-0197",
+      "dev-0237",
+      "dev-0243",
+      "dev-0256",
+      "dev-0274",
+      "dev-0292"
+    ]
+  },
+  "v26_sweep": {
+    "0.85": {
+      "score": 47.42490197277483,
+      "accuracy": 1.0,
+      "early_share": 0.16263725510180282,
+      "wrong_commits": 7,
+      "wasted": 0.0,
+      "cv_mean": 47.42490197277483,
+      "cv_std": 2.2604902375122005,
+      "saved_misses": [],
+      "new_misses": []
+    },
+    "0.9": {
+      "score": 45.743282494901486,
+      "accuracy": 1.0,
+      "early_share": 0.12905470824835816,
+      "wrong_commits": 6,
+      "wasted": 0.0,
+      "cv_mean": 45.743282494901486,
+      "cv_std": 2.038112366603487,
+      "saved_misses": [
+        "dev-0040"
+      ],
+      "new_misses": []
+    },
+    "0.95": {
+      "score": 45.55042535204435,
+      "accuracy": 1.0,
+      "early_share": 0.12584042253407243,
+      "wrong_commits": 6,
+      "wasted": 0.0,
+      "cv_mean": 45.55042535204435,
+      "cv_std": 1.925661372705932,
+      "saved_misses": [
+        "dev-0040"
+      ],
+      "new_misses": []
+    }
+  }
+}

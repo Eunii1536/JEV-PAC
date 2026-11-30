@@ -1,0 +1,36 @@
+{
+  "configs": {
+    "v2.2_locked": {
+      "score": 48.34,
+      "accuracy": 100.0,
+      "earliness": 17.8,
+      "early_words": 2.35,
+      "wrong_commits": 7,
+      "wasted": 0.0
+    },
+    "v2.5_exp_post4_hold": {
+      "score": 45.42,
+      "accuracy": 100.0,
+      "earliness": 11.8,
+      "early_words": 1.56,
+      "wrong_commits": 5,
+      "wasted": 0.0
+    }
+  },
+  "misses_v22": [
+    "dev-0040",
+    "dev-0197",
+    "dev-0237",
+    "dev-0243",
+    "dev-0256",
+    "dev-0274",
+    "dev-0292"
+  ],
+  "misses_v25": [
+    "dev-0040",
+    "dev-0197",
+    "dev-0243",
+    "dev-0256",
+    "dev-0274"
+  ]
+}

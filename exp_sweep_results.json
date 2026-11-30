@@ -1,0 +1,88 @@
+{
+  "configs": {
+    "v2.2_locked": {
+      "score": 48.34,
+      "accuracy": 100.0,
+      "earliness": 17.8,
+      "early_words": 2.35,
+      "wrong_commits": 7,
+      "wasted": 0.0
+    },
+    "tau_0.80": {
+      "score": 43.25,
+      "accuracy": 100.0,
+      "earliness": 19.3,
+      "early_words": 2.55,
+      "wrong_commits": 25,
+      "wasted": 0.0
+    },
+    "tau_0.85": {
+      "score": 43.25,
+      "accuracy": 100.0,
+      "earliness": 19.3,
+      "early_words": 2.55,
+      "wrong_commits": 25,
+      "wasted": 0.0
+    },
+    "tau_0.90": {
+      "score": 43.23,
+      "accuracy": 100.0,
+      "earliness": 19.3,
+      "early_words": 2.54,
+      "wrong_commits": 25,
+      "wasted": 0.0
+    },
+    "tau_0.95": {
+      "score": 41.64,
+      "accuracy": 100.0,
+      "earliness": 13.3,
+      "early_words": 1.8,
+      "wrong_commits": 19,
+      "wasted": 0.0
+    }
+  },
+  "cv_folds": [
+    {
+      "fold": "Fold 1",
+      "score": 49.21,
+      "accuracy": 100.0,
+      "earliness": 18.1,
+      "wrong_commits": 1,
+      "samples": "60 / 60"
+    },
+    {
+      "fold": "Fold 2",
+      "score": 41.83,
+      "accuracy": 100.0,
+      "earliness": 16.9,
+      "wrong_commits": 5,
+      "samples": "60 / 60"
+    },
+    {
+      "fold": "Fold 3",
+      "score": 39.14,
+      "accuracy": 100.0,
+      "earliness": 18.0,
+      "wrong_commits": 7,
+      "samples": "60 / 60"
+    },
+    {
+      "fold": "Fold 4",
+      "score": 43.92,
+      "accuracy": 100.0,
+      "earliness": 23.2,
+      "wrong_commits": 6,
+      "samples": "60 / 60"
+    },
+    {
+      "fold": "Fold 5",
+      "score": 42.04,
+      "accuracy": 100.0,
+      "earliness": 20.1,
+      "wrong_commits": 6,
+      "samples": "60 / 60"
+    }
+  ],
+  "cv_mean": 43.23,
+  "cv_stdev": 3.75
+}
